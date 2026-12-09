@@ -1,4 +1,4 @@
-obtained_marks = float(input("Enter_your_obtained_marks:"))
-total_marks = float(input("Enter_the_total_marks"))
+obtained_marks = float(input("Enter Your Obtained Marks: "))
+total_marks = float(input("Enter Total Marks: "))
 percentage = (obtained_marks / total_marks) * 100
-print(percentage)
+print(f"{percentage:.2f} %")
