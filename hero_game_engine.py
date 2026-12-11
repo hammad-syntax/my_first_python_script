@@ -1,21 +1,30 @@
-player_name = input("Enter Your Hero's name: ")
+player_name = input("Enter Your Hero's name: ").upper()
 Replays = 6
+inventory = ["Healing Potion", "Poison", "Arrows"]
 
 while Replays >=1:
      player_xp = int(input("Enter Player Xp (e.g., 70 or 120: "))
      
      print("\n--- PROCESSING GAME MECHANIC ENGINE ---\n")
 
-     if player_xp >= 100:
+     if player_xp >= 100: 
        rank = "Elite Knight"
        weapon_unlocked = "Laser sword"
+       inventory.append("Light Armor")   
        print(f"Congratulation {player_name}! You Have Leveled Up.")
-       Replays = 0  
+       if "Poison" in inventory:
+           print("Bonus Achievement: Flawless Victory!")
+       Replays = 0 
+        
      else:
         rank = "recruit"
         weapon_unlocked = "Wooden Sword"
         missing_xp = 100 - player_xp
         print(f"Welcome {player_name}! You Need {missing_xp} more to Level Up.")
+
+        if "Poison" in inventory:
+             inventory.remove("Poison")
+             print("You Used Poison")
         Replays -= 1
           
         if Replays >= 1:
@@ -26,5 +35,7 @@ while Replays >=1:
 print("\n--- Current Inventory Status ---\n")
 print("Player Character Title", rank)
 print("Current Equipped Weapon: ", weapon_unlocked)
+print("Unlocked Inventory Items: ")
 
-
+for items in inventory:
+     print("_", items)
