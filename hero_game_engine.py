@@ -14,7 +14,7 @@ while Replays >=1:
        print(f"Congratulation {player_name}! You Have Leveled Up.")
        if "Poison" in inventory:
            print("Bonus Achievement: Flawless Victory!")
-       Replays = 0 
+           break   
         
      else:
         rank = "recruit"
