@@ -1,11 +1,14 @@
 # My First Python Scripts
 
-A collection of beginner Python scripts created while learning Python through the **Hunarmand Punjab** program.
+**Status:** Completed ✅
+
+A collection of beginner Python scripts created while learning Python fundamentals through the **Hunarmand Punjab** program.
 
 ## Projects Included
 
-* **`hero_game_engine.py`**: A text-based game logic script that assigns player ranks and unlocks weapons based on Experience Points (XP).
+* **`hero_game_engine.py`**: An interactive text-based game engine featuring replay limits (`while` loops), inventory tracking (`list` methods & `for` loops), achievements, and crash-proof input validation (`try/except`).
 * **`percentage_calculator.py`**: Calculates and formats a student's percentage from obtained and total marks.
+* **`percentage_calculator_using_def_function.py`**: A modular version of the percentage calculator built using reusable `def` functions and `return` values.
 * **`student_report_system.py`**: Generates a student result card with pass/fail status and calculates missing percentage points if needed.
 
 ## How to Run
